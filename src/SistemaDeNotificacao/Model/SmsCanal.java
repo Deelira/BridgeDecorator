@@ -1,6 +1,6 @@
-package Model;
+package SistemaDeNotificacao.Model;
 
-import Interface.CanalEnvio;
+import SistemaDeNotificacao.Interface.CanalEnvio;
 
 public class SmsCanal implements CanalEnvio {
     @Override

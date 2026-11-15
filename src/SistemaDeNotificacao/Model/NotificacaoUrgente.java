@@ -1,6 +1,6 @@
-package Model;
+package SistemaDeNotificacao.Model;
 
-import Interface.CanalEnvio;
+import SistemaDeNotificacao.Interface.CanalEnvio;
 
 public class NotificacaoUrgente extends Notificacao{
     public NotificacaoUrgente(CanalEnvio canal) {

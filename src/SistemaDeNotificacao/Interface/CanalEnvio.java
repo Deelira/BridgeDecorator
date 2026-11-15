@@ -1,4 +1,4 @@
-package Interface;
+package SistemaDeNotificacao.Interface;
 
 public interface CanalEnvio {
     void enviar(String destinatario, String mensagem);
