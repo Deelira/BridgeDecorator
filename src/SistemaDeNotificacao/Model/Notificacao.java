@@ -16,4 +16,8 @@ public abstract class Notificacao {
 
     protected abstract String montarMensagem (String destinario);
 
+    public String getCanalNome() {
+        return canal.getNome();
+    }
+
 }
